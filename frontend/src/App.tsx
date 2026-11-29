@@ -1,4 +1,4 @@
-import { AlertCircle, ChevronDown, Loader2, Moon, Search, Sun } from "lucide-react";
+import { AlertCircle, ChevronDown, Info, Loader2, Moon, Search, Sun } from "lucide-react";
 import { Fragment, useCallback, useEffect, useRef, useState } from "react";
 
 import { AuthModal } from "@/components/auth-modal";
@@ -582,15 +582,30 @@ export default function App() {
             </h1>
             <span className="hidden sm:block h-5 w-px bg-gray-200 dark:bg-zinc-800" aria-hidden="true" />
             <p className="hidden sm:block text-sm text-gray-500 dark:text-zinc-400 truncate">
-              Semantic search and cited answers across classic philosophical texts
+              Search across classic philosophical texts
             </p>
+            <a
+              href="https://jessecui.com/#philosearch"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="About this project"
+              title="About this project"
+              className={cn(
+                "ml-auto shrink-0 p-2 rounded-md",
+                "text-gray-500 hover:text-gray-900 hover:bg-gray-100",
+                "dark:text-zinc-400 dark:hover:text-zinc-100 dark:hover:bg-zinc-800",
+                "focus-visible:outline-2 focus-visible:outline-blue-600",
+              )}
+            >
+              <Info className="w-4 h-4" aria-hidden="true" />
+            </a>
             <button
               type="button"
               onClick={toggleTheme}
               aria-label={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
               title={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
               className={cn(
-                "ml-auto shrink-0 p-2 rounded-md cursor-pointer",
+                "shrink-0 p-2 rounded-md cursor-pointer",
                 "text-gray-500 hover:text-gray-900 hover:bg-gray-100",
                 "dark:text-zinc-400 dark:hover:text-zinc-100 dark:hover:bg-zinc-800",
                 "focus-visible:outline-2 focus-visible:outline-blue-600",
