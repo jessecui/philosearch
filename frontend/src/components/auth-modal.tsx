@@ -74,7 +74,7 @@ export function AuthModal({ onAuthenticated }: AuthModalProps) {
         <form onSubmit={handleSubmit} className="space-y-4">
           <div className="space-y-2">
             <DialogDescription className="text-sm text-gray-500 dark:text-zinc-400">
-              A semantic search engine for philosophical texts
+              A search engine for classic philosophical texts
             </DialogDescription>
             <label
               htmlFor="creator-question"
